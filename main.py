@@ -1,7 +1,7 @@
 import os
 os.makedirs('/output',exist_ok=True)
 for f in os.listdir('/input'):
- if f[-3:]=='.in':
+ if'.in'==f[-3:]:
   t=open('/input/'+f).read().split();i=1;o=[]
   for _ in range(int(t[0])):
    R,C=int(t[i]),int(t[i+1]);g=t[i+2:i+2+R];i+=2+R
